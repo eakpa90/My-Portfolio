@@ -1,26 +1,22 @@
-import Reveal from "./Reveal";
-
 type Props = {
-  eyebrow: string;
   title: string;
   description?: string;
 };
 
-export default function SectionHeading({ eyebrow, title, description }: Props) {
+/** Centered section title with a short gradient underline (reference style). */
+export default function SectionHeading({ title, description }: Props) {
   return (
-    <Reveal>
-      <div className="max-w-2xl">
-        <p className="font-mono text-xs font-medium uppercase tracking-[0.25em] text-accent">
-          <span aria-hidden="true">{"// "}</span>
-          {eyebrow}
-        </p>
-        <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-          {title}
-        </h2>
-        {description ? (
-          <p className="mt-4 leading-relaxed text-mist">{description}</p>
-        ) : null}
-      </div>
-    </Reveal>
+    <div className="text-center">
+      <h2 className="font-display text-3xl font-semibold tracking-tight text-white">
+        {title}
+      </h2>
+      <div
+        className="mx-auto mt-3 h-[3px] w-14 rounded-full bg-gradient-to-r from-accent to-accent2 shadow-[0_0_10px_rgba(45,212,191,0.5)]"
+        aria-hidden="true"
+      />
+      {description ? (
+        <p className="mx-auto mt-4 max-w-xl leading-relaxed text-mist">{description}</p>
+      ) : null}
+    </div>
   );
 }

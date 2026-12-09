@@ -41,16 +41,13 @@ export default function Nav() {
           aria-label="Elias Akpa — back to top"
         >
           <span className="font-display text-lg font-bold tracking-tight text-white">
-            elias<span className="text-accent">.</span>akpa
-          </span>
-          <span className="hidden font-mono text-[11px] text-slate-500 transition-colors group-hover:text-accent sm:inline">
-            ~/portfolio
+            Elias <span className="text-accent">Akpa</span>
           </span>
         </a>
 
         <ul className="hidden items-center gap-1 lg:flex">
           {NAV_LINKS.map((link) => (
-            <li key={link.href}>
+            <li key={`${link.label}-${link.href}`}>
               <a
                 href={link.href}
                 className="rounded-md px-3.5 py-2 text-sm text-fog transition-colors hover:bg-white/5 hover:text-white"
@@ -65,7 +62,7 @@ export default function Nav() {
           <a
             href={SITE.cvPath}
             download="Elias-Akpa-CV.pdf"
-            className="hidden items-center gap-2 rounded-lg border border-accent/40 bg-accent/10 px-4 py-2 text-sm font-medium text-white transition hover:border-accent hover:bg-accent/20 sm:inline-flex"
+            className="hidden items-center gap-2 rounded-full bg-gradient-to-br from-accent to-teal-700 px-5 py-2 text-sm font-semibold text-white shadow-[0_0_16px_rgba(45,212,191,0.35)] transition hover:-translate-y-0.5 sm:inline-flex"
           >
             <Download className="h-4 w-4" aria-hidden="true" />
             Download CV
@@ -100,7 +97,7 @@ export default function Nav() {
           >
             <ul className="space-y-1 px-5 pb-6 pt-2">
               {NAV_LINKS.map((link) => (
-                <li key={link.href}>
+                <li key={`${link.label}-${link.href}`}>
                   <a
                     href={link.href}
                     onClick={() => setOpen(false)}
@@ -115,7 +112,7 @@ export default function Nav() {
                   href={SITE.cvPath}
                   download="Elias-Akpa-CV.pdf"
                   onClick={() => setOpen(false)}
-                  className="flex items-center justify-center gap-2 rounded-lg border border-accent/40 bg-accent/10 px-4 py-3 text-base font-medium text-white"
+                  className="flex items-center justify-center gap-2 rounded-full bg-gradient-to-br from-accent to-teal-700 px-4 py-3 text-base font-semibold text-white"
                 >
                   <Download className="h-4 w-4" aria-hidden="true" />
                   Download CV

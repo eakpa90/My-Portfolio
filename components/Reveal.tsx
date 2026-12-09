@@ -11,7 +11,7 @@ type RevealProps = {
 };
 
 /** Scroll-triggered fade/rise reveal. Respects prefers-reduced-motion. */
-export default function Reveal({ children, delay = 0, className, y = 24 }: RevealProps) {
+export default function Reveal({ children, delay = 0, className, y = 12 }: RevealProps) {
   const reduceMotion = useReducedMotion();
 
   return (

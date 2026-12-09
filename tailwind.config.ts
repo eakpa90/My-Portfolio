@@ -9,12 +9,12 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#0a0c10",
-        coal: "#0e1116",
-        panel: "#12161d",
-        line: "rgba(148,163,184,0.14)",
-        accent: "#5b8cff",
-        accent2: "#7c6cff",
+        ink: "#061014",
+        coal: "#0a1518",
+        panel: "#0d1a1e",
+        line: "rgba(45,212,191,0.16)",
+        accent: "#2dd4bf",
+        accent2: "#22d3ee",
         mist: "#94a3b8",
         fog: "#cbd5e1",
       },
