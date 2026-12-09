@@ -1,6 +1,10 @@
 import { ImageResponse } from "next/og";
 import { SITE } from "@/lib/data";
 
+// Required so the image is generated during `output: "export"` builds
+// (GitHub Pages). Harmless in normal dev/Vercel serving.
+export const dynamic = "force-static";
+
 export const alt = "Elias Akpa — Software Engineer | Python & Go Developer";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";

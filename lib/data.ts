@@ -6,7 +6,9 @@ export const SITE = {
   email: "eliasakpa90@gmail.com",
   github: "https://github.com/eakpa90",
   githubHandle: "@eakpa90",
-  cvPath: "/Elias-Akpa-CV.pdf",
+  // Prefixed with /My-Portfolio only in the GitHub Pages build
+  // (NEXT_PUBLIC_BASE_PATH is set by the deploy workflow).
+  cvPath: `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/Elias-Akpa-CV.pdf`,
 } as const;
 
 export const NAV_LINKS = [
