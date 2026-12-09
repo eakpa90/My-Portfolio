@@ -33,7 +33,9 @@ jobs:
       - name: Build static site
         env:
           NEXT_PUBLIC_BASE_PATH: /My-Portfolio
-          NEXT_PUBLIC_SITE_URL: https://eakpa90.github.io/My-Portfolio
+          # Domain root only — Next.js appends the /My-Portfolio basePath
+          # itself; including it here would double the path in og:image.
+          NEXT_PUBLIC_SITE_URL: https://eakpa90.github.io
         run: npm run build
 
       - name: Configure Pages
