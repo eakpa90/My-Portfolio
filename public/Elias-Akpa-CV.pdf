@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 3500 >>
+stream
+BT /F2 26 Tf 56 760 Td (ELIAS AKPA) Tj ET
+BT /F1 12 Tf 56 720.9 Td (Software Engineer | Python & Go Developer | Full-Stack Developer) Tj ET
+BT /F1 11 Tf 56 698.6999999999999 Td (Makurdi, Nigeria  |  eliasakpa90@gmail.com  |  github.com/eakpa90) Tj ET
+BT /F2 13 Tf 56 669.8499999999999 Td (SUMMARY) Tj ET
+BT /F1 11 Tf 56 648.3 Td (Software developer focused on building reliable applications, solving practical) Tj ET
+BT /F1 11 Tf 56 633.4499999999999 Td (problems, and transforming ideas into functional software. Primary experience in Python) Tj ET
+BT /F1 11 Tf 56 618.5999999999999 Td (and Go command-line systems, with HTML/CSS/JavaScript for the web. Software Engineering) Tj ET
+BT /F1 11 Tf 56 603.7499999999999 Td (Fellow at Learn2Earn \(Feb 2026 - Present\), with an earlier professional background in) Tj ET
+BT /F1 11 Tf 56 588.8999999999999 Td (accountancy.) Tj ET
+BT /F2 13 Tf 56 560.0499999999998 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 11 Tf 56 538.4999999999999 Td (Programming: Python, Go \(Golang\), JavaScript) Tj ET
+BT /F1 11 Tf 56 520.6499999999999 Td (Frontend: HTML5, CSS3, JavaScript) Tj ET
+BT /F1 11 Tf 56 502.79999999999984 Td (Tools: Git, GitHub, Visual Studio Code, Command Line) Tj ET
+BT /F2 13 Tf 56 473.9499999999998 Td (EXPERIENCE) Tj ET
+BT /F2 12 Tf 56 452.3999999999998 Td (Software Engineering Fellow - Learn2Earn \(February 2026 - Present\)) Tj ET
+BT /F1 11 Tf 56 433.1999999999998 Td (Practical software engineering training; Python and Go development; programming) Tj ET
+BT /F1 11 Tf 56 418.3499999999998 Td (fundamentals; problem-solving; Git/GitHub workflow. Public work: 23 repositories at) Tj ET
+BT /F1 11 Tf 56 403.4999999999998 Td (github.com/eakpa90.) Tj ET
+BT /F2 12 Tf 56 380.64999999999975 Td (Previous professional background - Accountancy \(not software engineering) Tj ET
+BT /F2 12 Tf 56 364.44999999999976 Td (employment\)) Tj ET
+BT /F1 11 Tf 56 345.2499999999998 Td (Professional field before software engineering: accountancy - precision with numbers,) Tj ET
+BT /F1 11 Tf 56 330.39999999999975 Td (record-keeping, and disciplined, rule-based work.) Tj ET
+BT /F2 13 Tf 56 301.5499999999997 Td (SELECTED PROJECTS) Tj ET
+BT /F2 11 Tf 56 279.9999999999997 Td (CampusFlow Helpdesk CLI \(Python\) - github.com/eakpa90/campusflow-next) Tj ET
+BT /F1 11 Tf 56 263.1499999999997 Td (Modular terminal IT helpdesk: automated priority engine, staff workload limits,) Tj ET
+BT /F1 11 Tf 56 248.2999999999997 Td (enforced ticket workflow \(open -> in_progress -> resolved\), search, reports, persistent) Tj ET
+BT /F1 11 Tf 56 233.4499999999997 Td (JSON storage, unit tests.) Tj ET
+BT /F2 11 Tf 56 212.5999999999997 Td (ATM Design - Defensive Simulation \(Python\) - github.com/eakpa90/ATM_Design.py) Tj ET
+BT /F1 11 Tf 56 195.74999999999972 Td (Modular ATM withdrawal simulation separating problem, algorithm and program:) Tj ET
+BT /F1 11 Tf 56 180.89999999999972 Td (Card/Account/Hardware/BankServer/Controller classes, PIN and card-retry limits,) Tj ET
+BT /F1 11 Tf 56 166.04999999999973 Td (authorisation hold/commit/rollback, automated tests, pseudocode and flowchart docs.) Tj ET
+BT /F2 11 Tf 56 145.19999999999973 Td (Sudoku Solver \(Go\) - github.com/eakpa90/sudok) Tj ET
+BT /F1 11 Tf 56 128.34999999999974 Td (Backtracking Sudoku solver with row/column/box validation and strict CLI input) Tj ET
+BT /F1 11 Tf 56 113.49999999999974 Td (checking.) Tj ET
+BT /F2 11 Tf 56 92.64999999999975 Td (Go Reload - Text Processor \(Go\) - github.com/eakpa90/go-reload) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 1045 >>
+stream
+BT /F1 11 Tf 56 760 Td (File-based text transformer: hex/bin decoding, upper/lower/capitalise markers,) Tj ET
+BT /F1 11 Tf 56 745.15 Td (punctuation and quoting rules, a->an correction; table-driven tests and benchmark.) Tj ET
+BT /F2 11 Tf 56 724.3 Td (Quart Checker \(Go\) - github.com/eakpa90/quart-checker) Tj ET
+BT /F1 11 Tf 56 707.4499999999999 Td (Identifies which quadA-quadE program \(1x1 to 50x50\) produced a pattern read from stdin,) Tj ET
+BT /F1 11 Tf 56 692.5999999999999 Td (by executing candidates and comparing output.) Tj ET
+BT /F2 11 Tf 56 671.7499999999999 Td (Terminal Calculator \(Python\) - github.com/eakpa90/The-Simple-Calculator) Tj ET
+BT /F1 11 Tf 56 654.8999999999999 Td (Standard-library-only terminal calculator \(add/sub/mul/div\) with validation for non-) Tj ET
+BT /F1 11 Tf 56 640.0499999999998 Td (finite numbers and division by zero.) Tj ET
+BT /F2 13 Tf 56 611.1999999999998 Td (EDUCATION) Tj ET
+BT /F1 11 Tf 56 589.6499999999999 Td (Higher National Diploma \(HND\), Accountancy - Benue State Polytechnic) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000003809 00000 n 
+0000003945 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5042
+%%EOF
