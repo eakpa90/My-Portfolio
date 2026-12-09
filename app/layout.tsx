@@ -1,25 +1,30 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { SITE } from "@/lib/data";
 
-const inter = Inter({
-  subsets: ["latin"],
+// Self-hosted variable fonts (latin subset, woff2 — see app/fonts/).
+// Using next/font/local instead of next/font/google means builds never
+// depend on fetching Google Fonts over the network, which intermittently
+// failed in CI ("Cannot read properties of null" in next/font).
+const inter = localFont({
+  src: "./fonts/inter-var-latin.woff2",
   variable: "--font-sans",
+  weight: "100 900",
   display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
+const spaceGrotesk = localFont({
+  src: "./fonts/space-grotesk-var-latin.woff2",
   variable: "--font-display",
-  weight: ["400", "500", "600", "700"],
+  weight: "300 700",
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
+const jetbrainsMono = localFont({
+  src: "./fonts/jetbrains-mono-var-latin.woff2",
   variable: "--font-mono",
-  weight: ["400", "500"],
+  weight: "100 800",
   display: "swap",
 });
 
