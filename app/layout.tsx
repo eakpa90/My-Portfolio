@@ -53,7 +53,12 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://github.com/eakpa90/My-Portfolio",
+    // Canonical page URL. NEXT_PUBLIC_SITE_URL is the domain root in the
+    // GitHub Pages build, so append the repo base path unless present.
+    url: (() => {
+      const base = process.env.NEXT_PUBLIC_SITE_URL ?? SITE.github;
+      return base.endsWith("/My-Portfolio") ? base : `${base}/My-Portfolio`;
+    })(),
     siteName: "Elias Akpa — Portfolio",
     title,
     description,
